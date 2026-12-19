@@ -9,6 +9,8 @@ localmente em JSON bruto e em Parquet particionado, pronto para análise com pan
 
 ## Pré-requisitos
 
+![Dashboard do projeto Fórmula 1](docs/assets/dashboard.png)
+
 - [pyenv](https://github.com/pyenv/pyenv) (ou [pyenv-win](https://github.com/pyenv-win/pyenv-win)) com Python **3.12.10**
 - [Poetry](https://python-poetry.org/) **2.0 ou superior**
 
