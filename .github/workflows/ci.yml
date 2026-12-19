@@ -39,7 +39,7 @@ jobs:
 
       - uses: actions/setup-python@v6
         with:
-          python-version-file: .python-version
+          python-version: "3.12"
           cache: poetry
 
       - name: Verificar pyproject.toml e poetry.lock
@@ -63,7 +63,7 @@ jobs:
 
       - uses: actions/setup-python@v6
         with:
-          python-version-file: .python-version
+          python-version: "3.12"
           cache: poetry
 
       - name: Instalar dependências (main + dev)
@@ -92,7 +92,7 @@ jobs:
 
       - uses: actions/setup-python@v6
         with:
-          python-version-file: .python-version
+          python-version: "3.12"
           cache: poetry
 
       - name: Instalar dependências (docs)
@@ -113,7 +113,7 @@ jobs:
 
       - uses: actions/setup-python@v6
         with:
-          python-version-file: .python-version
+          python-version: "3.12"
           cache: poetry
 
       - name: Instalar dependências (main + dev)
